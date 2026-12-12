@@ -4,11 +4,11 @@ A free browser extension for tracking Rust Twitch Drops while you watch. The sid
 
 ## Install the preview
 
-1. Download the ZIP from [the v1.0.11 release](https://github.com/Penk0/rust-drops-companion/releases/tag/v1.0.11) and extract it.
+1. Download the ZIP from [the v1.0.12 release](https://github.com/Penk0/rust-drops-companion/releases/tag/v1.0.12) and extract it.
 2. Open `edge://extensions` or `chrome://extensions` and enable **Developer mode**.
 3. Choose **Load unpacked** and select the extracted folder containing `manifest.json`.
 
-**Sync Facepunch** checks your linked Facepunch account for claimed rewards. Use **Paste Twitch Inventory** for watch progress. Claim rewards on Twitch.
+**Sync Facepunch** checks your linked Facepunch account for claimed rewards. For watch progress, choose **Paste Twitch Inventory → Open Twitch Inventory**, copy the visible page yourself, then paste it back and save the matched rewards. Claim rewards on Twitch.
 
 ## Feedback
 
